@@ -1,1 +1,1 @@
-# Welcome to the mhw-builder wiki!
+# MHW Builder wiki home
