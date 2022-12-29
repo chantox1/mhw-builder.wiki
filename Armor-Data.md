@@ -11,4 +11,4 @@ Each entry has the following values:
 * Skills: (array containing arrays of 2 ints each) Includes up to 3 integer pairs. The first value in each pair is the skill ID, and the second is the level.
 * Slots: (array of int) Up to 3 values; each one represents slot size in the range {1, 4}.
 
-When dealing with equipped armor in the site, we make one small exception to this format. When a deco is equipped, the armor's slot is replaced by an object {Size, Deco}. Size represents the slot's size and is thus the previous value stored in the slots, meanwhile deco is itself an object representing the full data of the equipped deco.
+When dealing with equipped armor in the site, we make one small exception to this format. When a deco is equipped, the armor's slot is replaced by an object {Size, Deco}. _Size_ represents the slot's size and is thus the previous value stored in the slots, meanwhile _Deco_ is itself an object representing the full data of the equipped deco.
