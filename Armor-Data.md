@@ -1,4 +1,4 @@
-`data/IB/{lang}/Armor.json`
+`data/IB/common/armor.json`
 
 Armor is represented by a JSON object with keys for armor pieces by index. For example, Leather Headgear, armor ID 0, is located at key "0". In the site's code, this armor piece might be accessed as `data.armor[0]`.
 
