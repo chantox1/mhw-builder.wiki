@@ -8,6 +8,6 @@ Each entry has the following values:
 * Max: (int) Max level of skill, without considering skill secrets.
 * Params: (array containing arrays of 5 ints each) In each sub-array, the first value is the skill's level, and the values to its right are the parameters associated with that level. These are ordered by level.
     * For example, the skill Agitator's Params[0] is [1, 4, 5, 0, 0], and Params[1] is [2, 8, 5, 0, 0].
-* Unlock (optional): (array of int) Only present in skills with an associated skill secret. Contains the skill IDs of the skills which activate the secret.
+* Unlock (optional): (array containing arrays of 2 ints) Only present in skills with an associated skill secret. Each sub-array contains first the id of a skill used to activate the secret, and second, the level of that skill which is needed to be considered.
 * MaxSecret (optional): (int) Only present in skills with an associated skill secret. Max level of skill with the skill secret activated.
 
