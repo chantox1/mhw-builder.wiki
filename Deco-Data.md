@@ -1,6 +1,6 @@
 `data/IB/{lang}/decoData.json`
 
-The object contains a single key, "decos", which is an array of entries. The index of each entry corresponds to its ID. In the future, this outer structure may change to something more akin to that of skill data.
+Decos are represented through an array, where the index of each entry corresponds to its ID. In the future, this outer structure may change to something more akin to that of skill data.
 
 Each entry has the following values:
 * Name: (string) Deco name
