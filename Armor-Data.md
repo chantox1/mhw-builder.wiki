@@ -3,7 +3,7 @@
 Armor is represented by a JSON object with keys for armor pieces by index. For example, Leather Headgear, armor ID 0, is located at key "0". In the site's code, this armor piece might be accessed as `data.armor[0]`.
 
 Each entry has the following values:
-* Name: (int) Name of the armor piece as a string id. In code, the string might be obtained as `data.armorNames[a.Name]`, where `a` is a particular piece of armor.
+* Name: (int) String id, used to index into the locale file located at `data/IB/{lang}/armorStr.json`
 * Rarity: (int) Armor rarity. Unlike how MHW handles it internally, this value is in the range {1, 12}, as you would see in the UI.
 * Type: (int) Armor piece's type, in range {0, 5}. These are, respectively, head, chest, arms, waist, legs, and charm.
 * Stats: (array of int) Defense values. Contains regular defense, followed by fire, water, ice, thunder, and dragon, in that order.
