@@ -21,16 +21,16 @@ Each entry has the following values:
 * Safi (optional): (bool) If this key is present, the weapon is a Safi'jiiva weapon, and subject to the awakening system.
 
 Weapon Ids are as follows:
-* GS: 0
-* SnS: 1
-* DBs: 2
-* LS: 3
-* Hammer: 4
-* HH: 5
-* Lance: 6
-* GL: 7
-* SA: 8
-* CB: 9
-* IG: 10
+0. GS
+1. SnS
+2. DBs
+3. LS
+4. Hammer
+5. HH
+6. Lance
+7. GL
+8. SA
+9. CB
+10. IG
 
 See the Armor Data page for exceptions to the format in Slots.
