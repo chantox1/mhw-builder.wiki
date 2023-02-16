@@ -21,6 +21,7 @@ Each entry has the following values:
 * Safi (optional): (bool) If this key is present, the weapon is a Safi'jiiva weapon, and subject to the awakening system.
 
 Weapon Ids are as follows:
+
 0. GS
 1. SnS
 2. DBs
