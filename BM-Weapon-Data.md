@@ -20,4 +20,17 @@ Each entry has the following values:
 * Skill (optional): (int) Id of skill granted by the weapon. Skills on weapons always contribute 1 skill level.
 * Safi (optional): (bool) If this key is present, the weapon is a Safi'jiiva weapon, and subject to the awakening system.
 
+Weapon Ids are as follows:
+* GS: 0
+* SnS: 1
+* DBs: 2
+* LS: 3
+* Hammer: 4
+* HH: 5
+* Lance: 6
+* GL: 7
+* SA: 8
+* CB: 9
+* IG: 10
+
 See the Armor Data page for exceptions to the format in Slots.
