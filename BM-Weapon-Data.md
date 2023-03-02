@@ -19,6 +19,9 @@ Each entry has the following values:
 * HiddenEleDmg (optional): (int) True hidden element damage present in the weapon.
 * Skill (optional): (int) Id of skill granted by the weapon. Skills on weapons always contribute 1 skill level.
 * Safi (optional): (bool) If this key is present, the weapon is a Safi'jiiva weapon, and subject to the awakening system.
+* Final (optional): (bool) If this key is present, the weapon is a final upgrade and thus augmentable.
+* Unique (optional): (bool) If present and false, the weapon is subject to custom upgrades (as long as the weapon is also a final upgrade).
+
 
 Weapon Ids are as follows:
 
